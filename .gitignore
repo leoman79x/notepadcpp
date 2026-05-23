@@ -1,0 +1,35 @@
+# CMake build outputs
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+/compile_commands.json
+/.ninja_deps
+/.ninja_log
+
+# Compiled binaries and libraries
+*.a
+*.dll
+*.dylib
+*.exe
+*.lib
+*.o
+*.obj
+*.out
+*.so
+*.so.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*~
+
+# Editor and OS metadata
+*.swp
+*.swo
+.DS_Store
+.idea/
+.vscode/
+Thumbs.db
